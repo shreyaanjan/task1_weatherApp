@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to bottom, #9cc9f5, #dfefff);
+  height: 100vh;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.weather-container {
+  width: 340px;
+}
+
+.search-bar {
+  display: flex;
+  background: white;
+  border-radius: 12px;
+  padding: 6px 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-bar button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.weather-card {
+  background: #f5f9ff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+}
+
+.weather-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.temp {
+  font-size: 52px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.condition {
+  color: #555;
+  margin-top: -6px;
+  text-transform: capitalize;
+}
+
+.weather-icon {
+  width: 80px;
+}
+
+.location {
+  margin-top: 10px;
+  color: #333;
+  font-weight: 500;
+}
+
+.weather-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  text-align: center;
+}
+
+.weather-info div span {
+  display: block;
+  font-size: 12px;
+  color: #777;
+}
+
+.weather-info div strong {
+  font-size: 14px;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
